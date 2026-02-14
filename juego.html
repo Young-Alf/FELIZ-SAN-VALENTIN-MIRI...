@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego de Amor - San Valentín</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="section-container">
+        <h1>💘 Pupiletras de Amor 💘</h1>
+        <p>Encuentra palabras románticas en la cuadrícula 💕. Selecciona letras consecutivas. ¡Gana puntos cuando marques una palabra! y un premio al completar todas!!!!!!!!!!!!!!!!!!!!!!!!!❤️</p>
+        <div id="grid" class="grid"></div>
+        <p id="score">Puntuación: 0</p>
+        <p id="message"></p>
+        <!-- Premio oculto inicialmente -->
+        <div id="premio" style="display: none; margin-top: 20px;">
+            <h2>¡Felicidades! Has completado el pupiletras 💖</h2>
+            <p>Tu premio: Un mensaje especial de amor. ¡Eres mi todo! ❤️</p>
+            <img src="images/Premio ft.jpg" alt="Premio" class="photo" style="width: 200px;"> <!-- Imagen de premio, sube a images/premio.jpg -->
+            <video controls style="width: 300px; margin: 10px auto; display: block;">
+                <source src="images/PREMIO VD.mp4" type="video/mp4">
+                Tu navegador no soporta video.
+            </video> <!-- Video de premio opcional, sube a images/premio.mp4 -->
+            <a href="dedicatoria.html">Ir a la Dedicatoria Especial 💌</a>
+        </div>
+        <a href="menu.html">Volver al Menú 💕</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
